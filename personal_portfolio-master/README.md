@@ -3,7 +3,7 @@ A simple, professional and  mobile friendly portfolio webpage coded using HTML, 
 I created my own JSON data for my projects done.
 Kindly Check it out :)
 
-LIVE Link: [View Now](https://github.com/O-LALA/my-portfolio.git)
+LIVE Link: [View Now](https://o-lala.github.io/my-portfolio/)
 
 ## Screenshots
 ![portfolio](https://github.com/O-LALA/my-portfolio/blob/main/personal_portfolio-master/portfolio.png)
